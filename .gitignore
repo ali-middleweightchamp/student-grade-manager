@@ -1,0 +1,8 @@
+.aider*
+__pycache__/
+.pytest_cache/
+.env
+knowledge.json
+rag_context.md
+.vscode/
+.DS_Store
